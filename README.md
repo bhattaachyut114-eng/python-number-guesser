@@ -1,6 +1,6 @@
 # Number Guesser Adventure
 
-This is a fun, interactive number guessing game written in Python.
+A Python number guessing game with difficulty levels, dynamic hot/cold hints, score tracking, and optional clues.
 
 ## How to play
 
